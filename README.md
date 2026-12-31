@@ -51,6 +51,5 @@
 
 **Jessie**
 
-- 博客：<https://sanshansss.github.io/blog/>
 - GitHub：<https://github.com/sanshansss>
 - 项目仓库：<https://github.com/sanshansss/spacecraft-dynamics-animations>
